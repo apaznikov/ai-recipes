@@ -55,6 +55,12 @@ remove defects and to narrow a choice; let the owner make the choice.
 6. **Reports come back as the final message,** with files as .txt; some harnesses refuse agent-written .md.
 7. **Convergence is a severity signal.** When independent auditors report the same defect, fix it first.
 8. **After every fix pass, run a narrow re-audit of the diff only.** It is cheap and it catches regressions.
+9. **Check behaviour by what is rendered, never by a counter.**
+   - Have reviewers judge a filter by the rows that disappear and the page height that shrinks, not by "3 of 54"
+     or an attribute.
+   - In the source case, both designers, two of four readers and one auditor of two reported a filter as working
+     while every row stayed on screen; the auditor scored that page 10.
+   - Write the check into every protocol.
 
 ## The blind reader panel (for choosing between designs)
 

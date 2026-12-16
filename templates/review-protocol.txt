@@ -16,7 +16,8 @@ End with JSON: {"<code>": {"clarity": n, "aesthetics": n, "explore": n}, ..., "r
 VIRTUAL AUDITOR: for each code check
 1. Data: every item of <data source> shown with the right fields and links; behaviour with 1/40 items, long titles,
    missing fields (feed fixtures by route interception); <data rules of this page, if any>.
-2. Interaction: search, filters, URL state, empty results, unknown values in the URL.
+2. Interaction: search, filters, URL state, empty results, unknown values in the URL — verify by what is RENDERED
+   (rows gone, page height, screenshots), never by a counter or an attribute.
 3. Identity: <who must be named and linked>; <who must not be named anywhere, including font files>.
 4. Accessibility: headings, landmarks, names, focus, keyboard order, AA contrast in both themes, theme control,
    reduced motion, 200 % zoom, 44 px targets; no horizontal scroll at 320/390/820/1180/1366/1440/1920; console errors;
