@@ -111,6 +111,16 @@ series.
 - Compare across rounds only if the personas, protocol, formula and reviewer counts did not change. Report the
   anchor's drift beside every delta.
 - Never report a score that was not measured. "8 → 9 after fixes" needs a re-score.
+- **Readers and auditors catch different defects; keep both.**
+  - Auditors' scripted scans found contrast, touch, zoom and font breaches.
+  - Readers found what scans missed:
+    - a year that wrapped as "202 / 6";
+    - hidden link labels naming a different paper than the visible title;
+    - a sticky bar covering a row of links;
+    - a tap that opened the wrong link.
+  - When one side reports a defect the other missed, verify it yourself; do not average it away.
+- **Auditor scores saturate.** Once hygiene is met, every candidate scores 9.5–10. From then on the readers' scores
+  and the owner separate them.
 - Expect these levels:
   - reader means plateau around 8–8.5, with single 9s;
   - auditor scores reach 9–9.5 once A and B are gone;
