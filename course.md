@@ -151,6 +151,12 @@ orchestrator verifies every A finding itself before acting on it.
   - a build piped into `tail`, which hid the failure. Never pipe a gate's output.
 - **Partial propagation.** A renumbering updated one language's mirrors only. Add a gate: the same example references
   in every language.
+- **Gates that ran after the output was written.** The build wrote the site, then ran its checks. A failed check
+  exited non-zero but left the defect on disk, ready to be published; one gate deleted the emulator before checking
+  it. Build into a temporary folder and swap it in only after every gate passes. Prove it by planting a defect in a
+  copy and checking the output folder, not just the exit code.
+- **A widget checked through its twin.** The Python model was gated; the JavaScript engine readers actually used was
+  not, so a broken bounds check shipped with a green build. Gate the code the reader runs.
 - **Interactive gates that fail closed.** A cover that opens only after a value is written to browser storage traps
   every reader whose browser blocks storage. Keep a page-local fallback, and test with storage disabled.
 - **A content gate that read the page sources** missed what readers saw: generated tables of contents, strings drawn

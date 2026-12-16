@@ -55,6 +55,9 @@ remove defects and to narrow a choice; let the owner make the choice.
 6. **Reports come back as the final message,** with files as .txt; some harnesses refuse agent-written .md.
 7. **Convergence is a severity signal.** When independent auditors report the same defect, fix it first.
 8. **After every fix pass, run a narrow re-audit of the diff only.** It is cheap and it catches regressions.
+10. **Give the engineering auditor a copy to break.** It plants one defect per copy (a leak, a wrong number, a gate
+    turned off) and reports which gates fire and what the output folder holds afterwards. This found the two gaps that
+    eight other reviewers could not see.
 9. **Check behaviour by what is rendered, never by a counter.**
    - Have reviewers judge a filter by the rows that disappear and the page height that shrinks, not by "3 of 54"
      or an attribute.
