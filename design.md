@@ -110,10 +110,15 @@ Results:
   shown that, so do not run it that way.
 
 ## Failure modes seen
+- **The panel's "I want to explore" axis rewards devices** (interactive charts, generated plates, diagrams). The owner
+  called four such finalists "overloaded" and kept a calmer incumbent. Ask the owner early whether the page should
+  carry a device at all. For a personal or institutional page, score "calm / nothing superfluous" instead of
+  "explore".
 - Taste turned into rules, and then into the auditor's rubric, so the audit enforced the misreading.
 - An auditor scoring without a fixed formula, which inflated an unchanged page from 7 to 9.
-- A designer reporting a working filter that CSS had disabled (`display:grid` overriding `[hidden]`). Verify the
-  behaviour yourself.
+- **`[hidden]` overridden by a `display` rule.** It happened three times in the source case: filters that hid nothing,
+  and a cover that stayed after it opened. Every designer and builder reported it as working. Put
+  `[hidden]{display:none!important}` in every base stylesheet, and verify behaviour by what renders.
 - A designer inventing content, such as a research area or metadata, which needs the owner's sign-off. Make
   "anything invented" an auditor finding.
 - A design built from an outdated copy of the content; for example, it named the wrong examples.

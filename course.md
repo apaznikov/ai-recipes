@@ -151,5 +151,10 @@ orchestrator verifies every A finding itself before acting on it.
   - a build piped into `tail`, which hid the failure. Never pipe a gate's output.
 - **Partial propagation.** A renumbering updated one language's mirrors only. Add a gate: the same example references
   in every language.
+- **Interactive gates that fail closed.** A cover that opens only after a value is written to browser storage traps
+  every reader whose browser blocks storage. Keep a page-local fallback, and test with storage disabled.
+- **A content gate that read the page sources** missed what readers saw: generated tables of contents, strings drawn
+  by scripts, SVG text, glossary entries linked early, and headings or badges right under a prediction. Run content
+  gates on the rendered page in reading order.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**
