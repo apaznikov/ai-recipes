@@ -1,0 +1,10 @@
+ITERATION <n> — decisions for every variant (from <k> readers and <m> auditors, blind round <r>)
+
+Apply to every variant:
+1. <lesson that cost points on several pages, stated as an outcome: e.g. "on a 390 phone the first item starts within
+   one short scroll">
+2. ...
+For your variant only (pasted below): your auditor's A and B items exactly as written, and the frictions two or
+more readers named. Keep what readers praised (listed). Do not chase single-reader taste.
+Re-run your checks (widths, themes, fixtures, requests, contrast), re-shoot, read the screenshots, report what
+changed and what you chose not to change, with a reason. Re-copy the data file from the live site before finishing.

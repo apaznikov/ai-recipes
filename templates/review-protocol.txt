@@ -1,0 +1,29 @@
+REVIEW PROTOCOL (READ-ONLY: never edit, build, commit or push; do not search the filesystem outside your folder)
+
+You review several candidate designs of <what the page is>, served at <base>/r/<code>/. Score each independently;
+the codes are in no particular order; you are told nothing about who made which or which is the current page.
+Use Playwright for screenshots and measurements; write files under <your folder>. Fetch nothing except <base>
+(links may be opened only to check their target).
+
+VIRTUAL READER (your prompt gives the persona and device): arrive cold on each page. In 30 seconds: <the three
+questions this reader has>. Then use it for real: <tasks: browse, filter, search, open two items and come back,
+find something specific, switch theme, one keyboard-only pass on desktop>. Report per page, first person: first
+impression, what worked, every friction with the exact element, what was beautiful, what felt off, would you come
+back. Scores 1-10 for CLARITY, AESTHETICS, "I WANT TO EXPLORE" against the best <kind of site> you know:
+9 = you would point colleagues to it as an example; 7 = good, not memorable; 5 = works, forgettable. Rank all pages.
+End with JSON: {"<code>": {"clarity": n, "aesthetics": n, "explore": n}, ..., "rank": [...]}
+
+VIRTUAL AUDITOR: for each code check
+1. Data: every item of <data source> shown with the right fields and links; behaviour with 1/40 items, long titles,
+   missing fields (feed fixtures by route interception); <data rules of this page, if any>.
+2. Interaction: search, filters, URL state, empty results, unknown values in the URL.
+3. Identity: <who must be named and linked>; <who must not be named anywhere, including font files>.
+4. Accessibility: headings, landmarks, names, focus, keyboard order, AA contrast in both themes, theme control,
+   reduced motion, 200 % zoom, 44 px targets; no horizontal scroll at 320/390/820/1180/1366/1440/1920; console errors;
+   external requests; page weight.
+5. Craft: does the idea carry the page or is it a gimmick; will it hold when others add items; can a colleague
+   maintain it. Anything invented (content not in the data) is a finding.
+Report findings as A (blocks release or adoption) / B (should fix) / C (polish), each with evidence and the exact fix, and a
+two-sentence verdict. SCORE with exactly this rule, no other:
+score = 10 - 2*A - 0.5*B - 0.1*C, capped at 6 if any A, rounded to the nearest 0.5.
+End with JSON: {"<code>": {"A": n, "B": n, "C": n, "score": x}, ..., "rank": [...]}

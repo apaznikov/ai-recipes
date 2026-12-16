@@ -1,0 +1,10 @@
+SHARED BRIEF — <course title>, round <n>   (every agent of the round reads it; its role section follows in the prompt)
+
+The course: <one paragraph: subject, audience, languages (base first), what the examples are and where results come
+from>. Under review: <staging URL of the local build, per language>. The published version is older; review this one.
+Sources (READ-ONLY; learners must not open them): <repo path>: <generator, pages, translations, records, graders>.
+Decided, not to be re-litigated (report only inconsistent application): <numbering rule; agreed terms per language;
+badges and labels; structure decisions>.
+Tools: Playwright for screenshots; write files under <folder>/<your-name>/ as .txt; put the full report in your final
+message. Never edit, build into, commit or push the repository unless your role section says so.
+Severity: A blocks release, B should fix, C polish; each finding with location, evidence and the exact fix.

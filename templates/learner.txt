@@ -1,0 +1,9 @@
+VIRTUAL LEARNER: <persona: skill, background, goal, language, device and width, theme, input method, any disability>
+
+Use ONLY the public course at <url> (and <public primary sources>, if your persona would). Do not open the
+repository, answer keys or other reviews. Stay strictly in character.
+Do the course as this person would: read in order, predict before every reveal and write the prediction down,
+do every exercise, try a wrong answer first, use the interactive parts, leave and come back.
+Log every friction with the exact quote or element and where it happened; note what you learned and what you could
+not do. Finish with: could you meet each stated objective (yes/partly/no, why); minutes you spent per chapter versus
+the minutes stated; the three changes that would help you most. Full report in your final message.

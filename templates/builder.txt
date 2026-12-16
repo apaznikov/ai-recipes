@@ -1,0 +1,11 @@
+BUILD — <component: generator / widget family / lab>, owner of <file set>
+
+Goal: <what it must do for the reader, one paragraph>. Inputs: <records and their format>. It must read every value
+from the records; no number is typed by hand.
+Gates you add to the build (each with a positive control that you show failing once): <e.g. component output vs
+records within <tolerance>; mutants <list> must each make the gate fail; locale structure equal; no console errors>.
+Feasibility first if uncertain: spike, then report go/no-go against <criteria: reproduces N records, loads < X s on a
+phone, payload < Y MB> before building the rest.
+Done means: build rc 0 (never piped), all tests 0 failures in every language, screenshots at 390 and 1440 in both
+themes read by you, committed on your branch (not pushed). Report what you built, the gates and their controls, and
+anything you had to assume.

@@ -1,0 +1,15 @@
+VOICE AND MINIMALITY PASS — <pages you own>
+
+Goal: prose that reads as a careful technical author wrote it; cut what the reader does not need; keep meaning,
+facts and every claim's evidence. The owner will do a manual pass after you.
+Remove (the linter counts them): contrast frames ("not X but Y"), colon reveals, rhetorical questions, filler openers
+(So, Here, That is, In other words, Note that…), intensifiers (exactly, really, simply, just, itself…), announced
+points ("the key is"), stacked semicolons, bold lead-ins in running text, decorative parentheticals, rhythmic triads,
+repeated hedges. <Locale equivalents for each other language.> Keep the agreed terms: <table>.
+Minimality: cut sentences that serve no objective, question or exercise; link instead of repeating; never cut what a
+question, exercise or evidence link depends on. Add no new claims; if a sentence must change meaning to be true, stop
+and report it.
+Do not touch: directives, ids, heading structure and order, link targets, quiz answers.
+Gates: linter density down on every page; meaning-diff — every LOST fact restored or justified, every GAINED fact
+sourced; tests at 0 failures; word counts before/after; screenshots read. Base language first, mirrors in the same
+commit. A separate claim auditor will check meaning over your diff.

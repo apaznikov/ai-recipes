@@ -1,0 +1,42 @@
+DESIGN BRIEF — <page name>, round <n>   (one copy per round; designers read it fully before designing)
+
+THE PAGE: <url of the live page>. <one paragraph: whose page, what it lists, who edits its data>.
+Source: <data file and its schema; the generator or the page's files>. The data file is edited by others: never
+change it or its schema; copy it from the live site before you finish.
+
+THE BAR: four fixed virtual readers and an auditor will score every variant BLIND, against the current page as a
+control. Readers score clarity, aesthetics and "I want to explore" 1-10 (9 = "I would point colleagues to it as an
+example"; 5 = "works, forgettable"). Auditor: 10 - 2*A - 0.5*B - 0.1*C, capped at 6 if any A. The aim is 9 from everyone (a direction: expect reader
+means near 8.5 for very good work).
+The readers: <persona 1, device, theme, goal> ... <persona 4>.
+
+THE OWNER'S TASTE — quoted; do NOT turn it into rules:
+  «<verbatim verdict>» (on <design>)   ...
+Reading: <one or two sentences on style and aesthetics; name what fails: gimmick / clutter / soft / bland>.
+
+WHAT WON BEFORE: <design>, <url>: <the mechanism that made it work, in one line>. Do not copy it.
+
+PRINCIPLES (apply from the start)
+1. Content first: <what must be on the first screen at 1440x900, 1366x768 and 390x844>.
+2. One hook for the page's primary action (<explore / get started / contact>) that rewards attention and works on
+   touch without hover.
+3. Plain words; nothing to decode.
+4. Theme control Auto/Light/Dark, Auto = system, remembered under "<prefix>-theme", applied before first paint,
+   aria-pressed; both themes designed with equal care.
+5. Hygiene: self-hosted subset fonts with name tables cut to the essential IDs (0,1,2,4,6,13,14) when names must not
+   appear; no external
+   requests; overflow-wrap on long tokens; 44 px targets; text >= 12 px (11 px phone); AA contrast both themes, 3:1
+   UI boundaries; reduced motion; forced colours; visible focus; weight <= <budget> KB with fonts.
+6. Data behaviour: 1 item, <typical> and 4x<typical> items; long titles; missing optional fields; deep links.
+7. <identity requirements: who must be named, linked; who must not be named>.
+
+CONTRACT
+- Work only in <your folder>. Never commit, push, deploy or edit the data file.
+- Screenshots with Playwright at 320, 390, 820, 1180, 1366, 1440, 1920, light and dark. No horizontal scroll.
+- Self-check before reporting: read your screenshots as the most sceptical persona would; list what keeps each score
+  below 9; fix it; re-shoot.
+- Report (final message, files as .txt): the idea in three lines; what the self-check changed; measured checks
+  (weight, contrast, requests, widths); screenshot paths.
+
+YOUR DIRECTION (per designer): <one strong idea from the subject's world> | <"push <favourite> to 9 without losing
+what the owner likes"> | <"write three concepts NOT among <all earlier names>, pick the strongest, say why, build it">

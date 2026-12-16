@@ -1,0 +1,9 @@
+CLAIM AUDIT (adversarial, READ-ONLY)
+
+Claim(s): <exact claim, e.g. "the rewrite preserved meaning" or "all 17 outcomes match the records">.
+Evidence trail: <diff range / logs / records / commands>.
+The gap to attack hardest: <the link you trust least>.
+Try to REFUTE each claim against the primary source. For every sentence that changed or states a fact, find the
+record that supports it. Verdict per claim: CONFIRMED / REFUTED / UNRESOLVED, with quoted evidence (file:line, record
+line). For a fix-diff re-audit: only the diff, VERIFIED or NOT FIXED per finding, plus any regression. Positive-control
+any checker you write (break one input on purpose; it must report exactly that).

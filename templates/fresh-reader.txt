@@ -1,0 +1,7 @@
+FRESH READER — voice and padding, pages <list>
+
+You have never seen earlier versions. A linter has already removed the obvious machine-writing tics; look for what a
+linter cannot see: sentences that say nothing, repeats of earlier chapters, detail no objective, question or exercise
+needs, hedges stated three ways, labels that do not explain themselves, claims that sound stronger or weaker than the
+evidence. For each: page, the exact sentence, cut / merge / rewrite (give the rewrite), and why. Never suggest cutting
+what a question, exercise or evidence link depends on. Rank the top ten.

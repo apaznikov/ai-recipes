@@ -1,0 +1,7 @@
+TERMINOLOGY TABLE — <subject>, languages <list>
+
+For every term, label, title and verb the course uses (list attached), give: current wording; the term practitioners
+use; the source (a standard taxonomy, a widely used tool's output names, a survey or textbook, a standards body; for
+other languages, the established literature in that language); a recommendation (keep / change / define at first use)
+with one line of reasoning. Flag terms that mean something else in a neighbouring field (they need disambiguation at
+first use). Do not invent sources; mark UNSOURCED where none exists. Output a table, one row per term.

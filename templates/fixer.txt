@@ -1,0 +1,8 @@
+FIX PASS — owner of <file set> (work in your own worktree/branch)
+
+Findings assigned to you: <pasted A/B items with evidence>. Files you own: <list>; anything outside them goes to
+<merge-list file> with the exact change, not into the file.
+For each finding: fix the CLASS, not the instance — search the whole artefact for the same defect and list where
+else you fixed it. Keep the base language and its mirrors in one commit. Rebuild (never pipe the build), run every
+gate and test, take screenshots of what you changed and read them. Commit on your branch only; do not push.
+Report: per finding FIXED / NOT FIXED (why) / NEEDS OWNER, the other places the class appeared, gate results.

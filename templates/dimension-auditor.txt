@@ -1,0 +1,10 @@
+AUDIT: <dimension> of <artefact> (READ-ONLY)
+
+What you audit: <url of the local build> and <sources, records>. Decided and not to be re-litigated: <list>.
+Your dimension only: <e.g. every question: answerable at the point it is asked, one defensible answer, minimal,
+distractors that discriminate, identical across languages; try a wrong answer first>.
+Weakest links we suspect: <1-3 specific spots>.
+Method: (1) find; (2) try to refute each finding yourself against the primary source; (3) report.
+Report: findings A (blocks release or adoption) / B (should fix) / C (polish), each with file:line or URL+element, evidence
+(quoted record, measurement, screenshot path) and the exact fix. A short list means you skimmed; a long list of
+trivia means you did not prioritise. Put the full report in your final message; files as .txt.

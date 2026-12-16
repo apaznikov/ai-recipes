@@ -1,0 +1,7 @@
+LANGUAGE EDIT — <language> (native reader), pages <all | list>
+
+Read the <language> version FIRST as a native reader who has not seen the base language: mark everything that reads
+as a translation, clumsy, ambiguous or wrong in register; terms that a practitioner would not use (give the term they
+would use, with a source). THEN compare with the base language for meaning drift, omissions and additions.
+Keep the agreed terms: <table>. Typography rules: <quotes, dashes, decimal separator, spaces>.
+Report A/B/C with page, the exact sentence, the fix; for a pass you are allowed to apply, apply only A/B and list C.
