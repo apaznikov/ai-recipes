@@ -162,5 +162,14 @@ orchestrator verifies every A finding itself before acting on it.
 - **A content gate that read the page sources** missed what readers saw: generated tables of contents, strings drawn
   by scripts, SVG text, glossary entries linked early, and headings or badges right under a prediction. Run content
   gates on the rendered page in reading order.
+- **Answers that leak through what a hidden value implies.** After the stated answer was hidden, readers could still
+  derive it: a neighbouring counter gave the hidden ratio, a chart's autoscaled axis gave the hidden total, a code tab
+  numbered the kernels the question asked to count, and one click on a mode the chapter invites drew every chart in
+  the answer's colours. Audit each question with one click on every control above it, and hide what lets the answer
+  be computed, not only the answer.
+- **A prose rewrite that kept every fact and still changed claims.** The meaning guard saw no lost number, yet about
+  2 % of rewritten sentences drifted: "only", "may", "in practice" and "nothing else" dropped; "observed in this
+  run" became "holds for this run"; "because" and "so" multiplied where the original only placed facts side by side.
+  Follow every rewrite with a per-sentence meaning audit that lists hedges and connectives before and after.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**
