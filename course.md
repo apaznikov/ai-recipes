@@ -171,5 +171,11 @@ orchestrator verifies every A finding itself before acting on it.
   2 % of rewritten sentences drifted: "only", "may", "in practice" and "nothing else" dropped; "observed in this
   run" became "holds for this run"; "because" and "so" multiplied where the original only placed facts side by side.
   Follow every rewrite with a per-sentence meaning audit that lists hedges and connectives before and after.
+- **A replaced question that kept its id.** Readers' answers are stored by question id, so returning readers saw
+  new questions marked solved, or locked on an answer to the old one. Give a changed question a new storage key, or
+  ship a one-time migration that clears exactly the changed ids, and test it by seeding old values.
+- **A leak fix that hid the teaching.** A late question re-asked a count that an earlier chapter teaches, and the fix
+  covered that chapter's own figures. Cover only what a reader meets before the teaching; after it, the question is a
+  check of that chapter, and the explanation should say so.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**

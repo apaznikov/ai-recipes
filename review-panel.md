@@ -64,6 +64,12 @@ remove defects and to narrow a choice; let the owner make the choice.
    - In the source case, both designers, two of four readers and one auditor of two reported a filter as working
      while every row stayed on screen; the auditor scored that page 10.
    - Write the check into every protocol.
+11. **Change the viewpoints between rounds, not only the reviewers.** A round that repeats the previous roles finds
+    what they find. In the source case each new role found a class four earlier rounds had missed:
+    - an expert adopting the material found statements true only for older hardware or older tool versions;
+    - a screen-reader persona heard a hidden answer in the numbers a chart exposes to assistive technology;
+    - an instructor preparing a class found plans citing renumbered items and poll links that stop at covers;
+    - for sibling courses, a cross-course auditor found false statements one course made about the other.
 
 ## The blind reader panel (for choosing between designs)
 
