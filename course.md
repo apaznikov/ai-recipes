@@ -177,5 +177,16 @@ orchestrator verifies every A finding itself before acting on it.
 - **A leak fix that hid the teaching.** A late question re-asked a count that an earlier chapter teaches, and the fix
   covered that chapter's own figures. Cover only what a reader meets before the teaching; after it, the question is a
   check of that chapter, and the explanation should say so.
+- **Graders that pass skipped work.** Every assignment harness checked correctness once and then timed calls it never
+  checked, so an empty kernel "passed" the speed target. Give a grader cheat variants as positive controls (skip the
+  work after a few calls, redefine the check macros, call the library, special-case the timed size, run on a
+  side stream); each must fail, the reference must pass, and the starter must fail. Record all of them.
+- **Instructions written from documentation, not from a run.** A lab's "run your own program" steps, taken from
+  the repositories at the pinned commits, could not run anything: the recorded runs had used a later kernel. Run the
+  reader's steps once, end to end, and write down exactly what worked, including the flags nobody documents.
+- **Evidence timed by two clocks.** A run on another host looked as if it began before its pre-registration was
+  committed; the host's clock was two minutes behind. Measure the offset when the run happens and record it.
+- **"As if published" is not "published".** When the owner wants material written as if a private repository were
+  open, link it, but do not call it public; add one line for readers who cannot open it yet.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**
