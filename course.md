@@ -188,5 +188,13 @@ orchestrator verifies every A finding itself before acting on it.
   committed; the host's clock was two minutes behind. Measure the offset when the run happens and record it.
 - **"As if published" is not "published".** When the owner wants material written as if a private repository were
   open, link it, but do not call it public; add one line for readers who cannot open it yet.
+- **Timings that measured the harness.** A per-call benchmark of kernels launched from Python timed the host's issue
+  rate, and a configuration search on those times reported one shape "2.4 times slower" at M = 1 than at M = 4 with
+  identical configurations. Time kernels as GPU time (CUDA-graph replay or profiler durations) beside the per-call
+  time, repeat them, and treat the first shape in a cold process (compiling, clocks still low) as confounded. Log the
+  clocks.
+- **A new check over all existing material broke the reader's extension path.** Running a new transform on every
+  example made the course's own "add an operation" recipe crash for readers who had not reached the chapter that
+  teaches the transform. When a gate grows to cover every example, also run the documented extension steps.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**
