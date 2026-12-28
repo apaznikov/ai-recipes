@@ -164,7 +164,10 @@ orchestrator verifies every A finding itself before acting on it.
   - a counter keyed to one instruction form;
   - a build piped into `tail`, which hid the failure. Never pipe a gate's output.
 - **Partial propagation.** A renumbering updated one language's mirrors only. Add a gate: the same example references
-  in every language.
+  in every language. A chapter reorder later updated every page and passed a
+  chapter-number gate that read page links, while a map drawn by a script still printed the old numbers, and an
+  auditor's regex for "chapter N" missed the script's "ch. N". Have scripts compute chapter numbers from the chapter
+  list (by slug) instead of typing them, and gate any typed number in scripts as well as in pages.
 - **Gates that ran after the output was written.** The build wrote the site, then ran its checks. A failed check
   exited non-zero but left the defect on disk, ready to be published; one gate deleted the emulator before checking
   it. Build into a temporary folder and swap it in only after every gate passes. Prove it by planting a defect in a
