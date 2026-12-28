@@ -77,12 +77,26 @@ and fixers own file sets. Reviewers are read-only. Briefs are in `templates/`; w
     source excerpt 1, interactive scene 3, prediction 5, graded task 5). Use 200 wpm for English prose and measure
     the speed for other languages and for code.
   - Links to the real tools for readers who want to go further.
+- **Order of presentation, everywhere.** This binds every page, chapter, section, prediction and exercise, not
+  only the first chapter.
+  - A chapter starts gently: why it matters and one concrete example come before formalism, and its first screen
+    (title, opening, goals, widget labels, everything down to the first prediction) carries few new terms.
+  - Every term is defined before or where it is first used. A "chapter N shows this" pointer is fine only where the
+    reader can skip it safely.
+  - "What you need" lists everything the course relies on. Where a chapter breaks without some of it, add a short
+    ramp of 150–250 words in that chapter.
+  - Audit it with a novice who knows exactly what "What you need" says and reads in order. Keep a separate sequencing
+    analyst who maps where each concept is defined against where it is first used.
 - **Exercises and labs.** Exercises go at the end of the chapter that teaches them. Labs come last, each with a level
   and a time. Say so when a chapter is short; never pad it.
 - **Title.** It names the method and covers the scope; never a generic field name.
 
 ### 4. Interactivity (builders, one per widget family)
-- **Predict, then reveal.** Explain how the prediction works at the point of use.
+- **Predict, then reveal.** Explain how the prediction works at the point of use. A prediction must be answerable by reasoning
+  from what the course has taught so far, or from everyday intuition. If its deciding fact comes later, it is a guess,
+  and a guess teaches frustration. Move the question below the teaching it needs, or move a definition above it.
+  When you add text before a question, give premises, never the conclusion in other words. A question whose wording
+  or answer changes gets a new storage key.
 - **One illustration language everywhere.** It shows the state the subject is about (memory, a causal graph, a
   schedule), stepped, with a reset. Build ONE prototype, show it to the owner, then roll it out behind a gate against
   the records.
@@ -196,5 +210,14 @@ orchestrator verifies every A finding itself before acting on it.
 - **A new check over all existing material broke the reader's extension path.** Running a new transform on every
   example made the course's own "add an operation" recipe crash for readers who had not reached the chapter that
   teaches the transform. When a gate grows to cover every example, also run the documented extension steps.
+- **A course that opened at the deep end.** In three courses, readers met questions before the terms they needed:
+  - a front-page question that needed the first chapter's model to answer;
+  - a first chapter whose opening paragraph used five terms it defined three sections later;
+  - a chapter that depended on a later chapter's notation;
+  - predictions keyed to facts the page stated only after the question, so a reader who reasoned correctly from
+    what had been taught was marked wrong.
+
+  Each chapter had passed fact, voice and design review. None of those reviews reads in order as a novice, so none
+  could see it. Audit the order of presentation explicitly, over the whole course.
 - **A visual fix that broke layout elsewhere.** Screenshot every page at all widths before reporting.
 - **"Fully updated" reported while a planned item was still open.**
